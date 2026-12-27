@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+
+# Loom / run directory
+run/
+remappedSrc/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+bin/

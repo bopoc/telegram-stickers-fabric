@@ -1,0 +1,21 @@
+{
+  "telegramstickers.chat.label": "[ТГ]",
+  "telegramstickers.chat.sticker": "стикер",
+  "commands.telegramstickers.status.header": "Telegram Stickers",
+  "commands.telegramstickers.status.state": "Состояние: %s",
+  "commands.telegramstickers.status.bot": "Бот: @%s",
+  "commands.telegramstickers.status.chats.all": "Разрешённые чаты: все",
+  "commands.telegramstickers.status.chats.list": "Разрешённые чаты: %s",
+  "commands.telegramstickers.status.error": "Последняя ошибка: %s",
+  "commands.telegramstickers.status.proxy": "Прокси: %s",
+  "commands.telegramstickers.hint.no_connection": "Нет связи с api.telegram.org. Если Telegram заблокирован: включите VPN или впишите HTTP-прокси в поле \"proxy\" в config/telegram-stickers.json (например http://127.0.0.1:2080) и выполните /tgstickers reload",
+  "commands.telegramstickers.hint.proxy_failed": "Не удалось подключиться через прокси %s. Проверьте, что VPN/прокси-клиент запущен и порт в поле \"proxy\" совпадает с его HTTP/mixed-портом, затем /tgstickers reload",
+  "commands.telegramstickers.reloaded": "Конфиг Telegram Stickers перезагружен",
+  "commands.telegramstickers.test": "Тестовый стикер добавлен в чат",
+  "commands.telegramstickers.testanim": "Тестовый анимированный стикер добавлен в чат",
+  "commands.telegramstickers.state.disabled": "выключен (нет токена бота в конфиге)",
+  "commands.telegramstickers.state.connecting": "подключение...",
+  "commands.telegramstickers.state.running": "работает",
+  "commands.telegramstickers.state.error": "ошибка",
+  "commands.telegramstickers.state.stopped": "остановлен"
+}

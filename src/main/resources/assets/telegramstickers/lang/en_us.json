@@ -1,0 +1,21 @@
+{
+  "telegramstickers.chat.label": "[TG]",
+  "telegramstickers.chat.sticker": "sticker",
+  "commands.telegramstickers.status.header": "Telegram Stickers",
+  "commands.telegramstickers.status.state": "State: %s",
+  "commands.telegramstickers.status.bot": "Bot: @%s",
+  "commands.telegramstickers.status.chats.all": "Allowed chats: all",
+  "commands.telegramstickers.status.chats.list": "Allowed chats: %s",
+  "commands.telegramstickers.status.error": "Last error: %s",
+  "commands.telegramstickers.status.proxy": "Proxy: %s",
+  "commands.telegramstickers.hint.no_connection": "Cannot reach api.telegram.org. If Telegram is blocked: turn on a VPN or set an HTTP proxy in the \"proxy\" field of config/telegram-stickers.json (for example http://127.0.0.1:2080) and run /tgstickers reload",
+  "commands.telegramstickers.hint.proxy_failed": "Could not connect through proxy %s. Make sure your VPN/proxy client is running and \"proxy\" matches its HTTP/mixed port, then run /tgstickers reload",
+  "commands.telegramstickers.reloaded": "Telegram Stickers config reloaded",
+  "commands.telegramstickers.test": "Test sticker added to chat",
+  "commands.telegramstickers.testanim": "Test animated sticker added to chat",
+  "commands.telegramstickers.state.disabled": "disabled (no bot token in config)",
+  "commands.telegramstickers.state.connecting": "connecting...",
+  "commands.telegramstickers.state.running": "running",
+  "commands.telegramstickers.state.error": "error",
+  "commands.telegramstickers.state.stopped": "stopped"
+}

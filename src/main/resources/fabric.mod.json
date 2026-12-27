@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "telegramstickers",
+  "version": "${version}",
+  "name": "Telegram Stickers",
+  "description": "Receives stickers from a Telegram bot and renders them right in the Minecraft chat.",
+  "authors": [
+    "telegramstickers"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.telegramstickers.client.TelegramStickersClient"
+    ]
+  },
+  "mixins": [
+    "telegramstickers.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "26.2",
+    "java": ">=25"
+  }
+}
