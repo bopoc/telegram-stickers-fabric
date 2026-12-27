@@ -1,4 +1,4 @@
-# Telegram Stickers for Minecraft
+# Telegram Stickers for Minecraft (ПОЛНЫЙ ВАЙБКОД)
 
 Клиентский мод для **Minecraft 26.2 (Fabric)**, который получает стикеры из Telegram через бота и показывает их **картинками прямо в чате Minecraft**.
 
